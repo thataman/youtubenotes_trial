@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Frame Capture",
+  "version": "1.0",
+  "description": "Capture current frame from YouTube video into canvas.",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "host_permissions": [
+    "https://www.youtube.com/*"
+  ]
+}
