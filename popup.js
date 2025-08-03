@@ -25,7 +25,7 @@ document.getElementById("captureBtn").addEventListener("click", async () => {
         canvas.height = img.height;
         ctx.drawImage(img, 0, 0);
 
-        // Show download button
+   
         const downloadBtn = document.getElementById("downloadBtn");
         downloadBtn.style.display = "inline-block";
         downloadBtn.onclick = () => {
@@ -34,10 +34,10 @@ document.getElementById("captureBtn").addEventListener("click", async () => {
           a.download = "youtube-frame.png";
           a.click();
         };
-      };
+       };
       img.src = result;
     } else {
-      alert("⚠️ Could not find a video on this page.");
+      alert(" Could not find a video on this page");
     }
   });
 });
